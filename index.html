@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharshini | Portfolio Resume</title>
+    <meta name="description" content="Portfolio Resume of Dharshini, BCA Student">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Dharshini<span>.</span></div>
+        <!-- Checkbox hack for mobile menu (No JS) -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>DHARSHINI</h1>
+            <h2>Bachelor of Computer Applications (BCA) Student</h2>
+            <div class="contact-info-hero">
+                <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
+                <p><i class="fas fa-envelope"></i> xyz@gmail.com</p>
+                <p><i class="fas fa-phone-alt"></i> +91 XXXXXXXXXX</p>
+            </div>
+            <a href="#" class="btn primary-btn"><i class="fas fa-download"></i> Download Resume</a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content card">
+                <p>Dedicated and motivated BCA student with an interest in technology, programming, and continuous learning. Passionate about developing technical skills and creating meaningful projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <h4>Nehru Memorial College, Puthanampatti <br><small>Bharathidasan University</small></h4>
+                        <span class="date">2024–2027</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Higher Secondary (12th)</h3>
+                        <h4>Government Higher Secondary School, Thapettai</h4>
+                        <span class="date">2023–2024</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>SSLC (10th)</h3>
+                        <h4>Government Higher Secondary School, Thapettai</h4>
+                        <span class="date">2021–2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card card">
+                    <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fab fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fab fa-js-square skill-icon" style="color: #F7DF1E;"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fas fa-code skill-icon" style="color: #00599C;"></i>
+                    <h3>C</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fab fa-java skill-icon" style="color: #007396;"></i>
+                    <h3>Java</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fab fa-python skill-icon" style="color: #3776AB;"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fas fa-database skill-icon" style="color: #4479A1;"></i>
+                    <h3>MySQL</h3>
+                </div>
+                <div class="skill-card card">
+                    <i class="fas fa-lightbulb skill-icon" style="color: #FFB300;"></i>
+                    <h3>Problem Solving</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="grid-3">
+                <div class="project-card card">
+                    <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Student Management System</h3>
+                    <p>A comprehensive system to manage student records, grades, and attendance with an intuitive user interface.</p>
+                </div>
+                <div class="project-card card">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive, modern portfolio website showcasing skills, projects, and educational background using HTML and CSS.</p>
+                </div>
+                <div class="project-card card">
+                    <div class="card-icon"><i class="fas fa-clipboard-check"></i></div>
+                    <h3>Attendance Management System</h3>
+                    <p>A digital solution for tracking daily attendance, generating reports, and managing student absence effectively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            <div class="grid-3">
+                <div class="certificate-card card">
+                    <i class="fas fa-certificate cert-icon"></i>
+                    <h3>Introduction to Programming</h3>
+                    <p>Online Certification</p>
+                </div>
+                <div class="certificate-card card">
+                    <i class="fas fa-certificate cert-icon"></i>
+                    <h3>Web Development Basics</h3>
+                    <p>Online Certification</p>
+                </div>
+                <div class="certificate-card card">
+                    <i class="fas fa-certificate cert-icon"></i>
+                    <h3>Python for Beginners</h3>
+                    <p>Online Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Internship</h2>
+            <div class="internship-content card">
+                <h3>Software Development Intern</h3>
+                <h4>Sample Tech Company</h4>
+                <span class="date">Duration: 3 Months</span>
+                <ul>
+                    <li>Assisted in developing front-end components for web applications using HTML, CSS, and basic JavaScript.</li>
+                    <li>Collaborated with the team to ensure responsive and accessible user interfaces.</li>
+                    <li>Participated in daily stand-ups and learned industry best practices for web development.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <div class="grid-2">
+                <div class="achievement-card card">
+                    <i class="fas fa-trophy achievement-icon"></i>
+                    <h3>Hackathon Participant</h3>
+                    <p>Actively participated in inter-college coding competitions and hackathons to build practical skills.</p>
+                </div>
+                <div class="achievement-card card">
+                    <i class="fas fa-medal achievement-icon"></i>
+                    <h3>Academic Excellence</h3>
+                    <p>Maintained a strong academic record and consistently secured good grades in core computer science subjects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-item card">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Phone</h3>
+                    <p>+91 XXXXXXXXXX</p>
+                </div>
+                <div class="contact-item card">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p>xyz@gmail.com</p>
+                </div>
+                <div class="contact-item card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Location</h3>
+                    <p>Chennai, Tamil Nadu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 DHARSHINI | Portfolio Resume</p>
+        </div>
+    </footer>
+</body>
+</html>
